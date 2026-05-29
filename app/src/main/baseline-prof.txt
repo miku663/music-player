@@ -5997,7 +5997,7 @@ Landroidx/compose/material3/MinimumInteractiveModifierNode$$ExternalSyntheticLam
 SPLandroidx/compose/material3/MinimumInteractiveModifierNode$$ExternalSyntheticLambda0;-><init>(ILandroidx/compose/ui/layout/Placeable;I)V
 PLandroidx/compose/material3/MinimumInteractiveModifierNode$$ExternalSyntheticLambda0;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 Landroidx/compose/material3/ModalBottomSheetKt;
-HSPLandroidx/compose/material3/ModalBottomSheetKt;->rememberModalBottomSheetState(ZLkotlin/jvm/functions/Function1;Landroidx/compose/runtime/Composer;II)Landroidx/compose/material3/SheetState;
+HSPLandroidx/compose/material3/ModalBottomSheetKt;->rememberBottomSheetState(ZLkotlin/jvm/functions/Function1;Landroidx/compose/runtime/Composer;II)Landroidx/compose/material3/SheetState;
 Landroidx/compose/material3/ModalBottomSheetKt$$ExternalSyntheticLambda3;
 SPLandroidx/compose/material3/ModalBottomSheetKt$$ExternalSyntheticLambda3;-><init>()V
 Landroidx/compose/material3/MotionScheme;
